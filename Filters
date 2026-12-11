@@ -740,6 +740,19 @@
       "tagStyle": "filled",
       "textColor": "#FFFFFF",
       "type": "filter"
+    },
+    {
+      "borderColor": "#00000000",
+      "groupId": "gs",
+      "id": "size",
+      "imageURL": "",
+      "isEnabled": true,
+      "name": "{1}",
+      "pattern": "(?i)(?<![\\w.٠-٩])([0-9]{1,4}(?:[.,][0-9]{1,2})?\\s?[MGT]i?B|[٠-٩]{1,4}(?:[.,٫][٠-٩]{1,2})?\\s?(?:ميقا|قيقا|تيرا))(?!\\w)",
+      "tagColor": "#00000000",
+      "tagStyle": "filled",
+      "textColor": "#FFFFFF",
+      "type": "filter"
     }
   ],
   "groups": [
@@ -796,6 +809,12 @@
       "id": "streaming",
       "isExpanded": false,
       "name": "Streaming"
+    },
+    {
+      "color": "#8E8E93",
+      "id": "gs",
+      "isExpanded": true,
+      "name": "Size"
     }
   ]
 }
